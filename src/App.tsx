@@ -85,7 +85,7 @@ export default function App() {
             </div>
             <div>
               <h1 className="text-lg font-bold tracking-tight text-white sm:text-xl">
-                Bee Data Billing Calculator
+                Bee Data Calculator
               </h1>
               <p className="text-xs text-slate-400 sm:text-sm">Enter one rate, see every pay option</p>
             </div>
